@@ -192,7 +192,7 @@
 
 ## 8. Defeitos Conhecidos
 
-| ID | Defeito | Camada | Situação atual |
+| ID | Defeito | Camada | 
 |----|----------|---------|
-|DF001 |permite cadastro de e-mail em formato inválido | API |Resolvido|
-| | | API ||
+|DF001 |permite cadastro de e-mail em formato inválido | API |
+| | | API |
